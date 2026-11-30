@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-11-30T15:31:24",
+  "last_updated": "2026-11-30T15:31:59",
   "html": {
     "https://web.archive.org/web/20260522180607if_/https://twitter.com/6De_dian/status/2057885733075980470": {
       "status": "done",
@@ -33577,9 +33577,9 @@
         "20260812181632_twitter_com_6De_dian_status_2087604160250470743.json",
         "20260812181731_twitter_com_6De_dian_status_2087604410327421070.json"
       ],
-      "last_updated": "2026-10-17T07:04:41",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260812181731if_/https://pbs.twimg.com/profile_images/2085347358645362688/1IR-AHAq_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7ff7876f7e90>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 6
+      "last_updated": "2026-11-30T15:31:59",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260812181731if_/https://pbs.twimg.com/profile_images/2085347358645362688/1IR-AHAq_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/profile_images/2033549368356458496/wreJawqD_normal.jpg": {
       "status": "done",
